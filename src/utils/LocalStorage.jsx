@@ -1,0 +1,263 @@
+const employees = [
+  {
+    id: "1",
+    firstName: "Ahmed",
+    email: "a@a.com",
+    password: "123",
+    taskNumber: 3,
+    tasks: [
+      {
+        title: "Design Login Page",
+        description: "Create responsive login page UI with Tailwind CSS.",
+        date: "2025-10-01",
+        category: "Design",
+        active: true,
+        newTask: "New Task",
+        completed: false,
+        failed: false,
+      },
+      {
+        title: "API Integration",
+        description: "Connect frontend with backend using Axios.",
+        date: "2025-10-03",
+        category: "Development",
+        active: false,
+        newTask: "completed",
+        completed: true,
+        failed: false,
+      },
+      {
+        title: "Fix Navbar Bug",
+        description: "Resolve mobile menu issue in navbar.",
+        date: "2025-10-05",
+        category: "Bug Fix",
+        active: false,
+        newTask: "failed",
+        completed: false,
+        failed: true,
+      },
+    ],
+  },
+  {
+    id: "2",
+    firstName: "Fatima",
+    email: "fatima2@cmp.com",
+    password: "123",
+    taskNumber: 4,
+    tasks: [
+      {
+        title: "Database Schema",
+        description: "Design Firestore schema for tasks collection.",
+        date: "2025-09-29",
+        category: "Database",
+        active: true,
+        newTask: true,
+        completed: false,
+        failed: false,
+      },
+      {
+        title: "Write Documentation",
+        description: "Prepare project documentation for setup.",
+        date: "2025-10-04",
+        category: "Documentation",
+        active: false,
+        newTask: false,
+        completed: true,
+        failed: false,
+      },
+      {
+        title: "Testing Login API",
+        description: "Check login API response and error handling.",
+        date: "2025-10-06",
+        category: "Testing",
+        active: true,
+        newTask: false,
+        completed: false,
+        failed: false,
+      },
+      {
+        title: "Deploy Backend",
+        description: "Deploy Node.js API on Vercel.",
+        date: "2025-10-07",
+        category: "Deployment",
+        active: false,
+        newTask: false,
+        completed: false,
+        failed: true,
+      },
+    ],
+  },
+  {
+    id: "3",
+    firstName: "Ali",
+    email: "ali3@cmp.com",
+    password: "123",
+    taskNumber: 4,
+    tasks: [
+      {
+        title: "UI Review",
+        description: "Review UI components for accessibility.",
+        date: "2025-09-28",
+        category: "Design",
+        active: false,
+        newTask: false,
+        completed: true,
+        failed: false,
+      },
+      {
+        title: "Auth System",
+        description: "Implement Firebase Auth with role-based login.",
+        date: "2025-10-02",
+        category: "Development",
+        active: true,
+        newTask: true,
+        completed: false,
+        failed: false,
+      },
+      {
+        title: "Bug Fixing",
+        description: "Fix cart update issue in e-commerce app.",
+        date: "2025-10-04",
+        category: "Bug Fix",
+        active: false,
+        newTask: false,
+        completed: false,
+        failed: true,
+      },
+      {
+        title: "Team Meeting",
+        description: "Attend weekly progress meeting with manager.",
+        date: "2025-10-05",
+        category: "Meeting",
+        active: false,
+        newTask: false,
+        completed: false,
+        failed: true,
+      },
+    ],
+  },
+  {
+    id: "4",
+    firstName: "Sara",
+    email: "sara4@cmp.com",
+    password: "123",
+    taskNumber: 3,
+    tasks: [
+      {
+        title: "Landing Page",
+        description: "Build responsive landing page for product.",
+        date: "2025-09-30",
+        category: "Design",
+        active: true,
+        newTask: true,
+        completed: false,
+        failed: false,
+      },
+      {
+        title: "SEO Optimization",
+        description: "Improve SEO rankings using meta tags.",
+        date: "2025-10-03",
+        category: "Marketing",
+        active: false,
+        newTask: false,
+        completed: true,
+        failed: false,
+      },
+      {
+        title: "Client Feedback",
+        description: "Incorporate client feedback into dashboard.",
+        date: "2025-10-05",
+        category: "Feedback",
+        active: false,
+        newTask: false,
+        completed: false,
+        failed: true,
+      },
+    ],
+  },
+  {
+    id: "5",
+    firstName: "Bilal",
+    email: "bilal5@cmp.com",
+    password: "123",
+    taskNumber: 4,
+    tasks: [
+      {
+        title: "Setup CI/CD",
+        description: "Configure GitHub Actions for auto deploy.",
+        date: "2025-10-01",
+        category: "DevOps",
+        active: true,
+        newTask: true,
+        completed: false,
+        failed: false,
+      },
+      {
+        title: "Bug in Cart",
+        description: "Fix issue with cart total not updating.",
+        date: "2025-10-02",
+        category: "Bug Fix",
+        active: false,
+        newTask: false,
+        completed: true,
+        failed: false,
+      },
+      {
+        title: "Unit Testing",
+        description: "Write unit tests for user service.",
+        date: "2025-10-04",
+        category: "Testing",
+        active: true,
+        newTask: false,
+        completed: false,
+        failed: false,
+      },
+      {
+        title: "Security Audit",
+        description: "Check app vulnerabilities with OWASP.",
+        date: "2025-10-06",
+        category: "Security",
+        active: false,
+        newTask: false,
+        completed: false,
+        failed: true,
+      },
+    ],
+  },
+];
+
+const admin = [
+  {
+    id: "admin-1",
+    firstName: "Umar",
+    email: "admin@me.com",
+    password: "123",
+  },
+    {
+    id: "admin-2",
+    firstName: "Umar",
+    email: "admin@me.com",
+    password: "123",
+  },
+    {
+    id: "admin-3",
+    firstName: "Umar",
+    email: "admin@me.com",
+    password: "123",
+  },
+
+];
+
+
+export const setLocalStorage = () => {
+  localStorage.setItem("employees", JSON.stringify(employees));
+  localStorage.setItem("admin", JSON.stringify(admin));
+};
+export const getLocalStorage = () => {
+  const employeesData = JSON.parse(localStorage.getItem("employees")) || [];
+  const adminData = JSON.parse(localStorage.getItem("admin")) || [];
+
+  return { employeesData, adminData };
+
+  
+}

@@ -1,0 +1,15 @@
+@import "tailwindcss";
+/* prefer lowercase id for robustness: #tasklist */
+#tasklist {
+  -ms-overflow-style: none; /* IE and old Edge */
+  scrollbar-width: none;    /* Firefox */
+}
+
+/* Chrome, Safari, Opera */
+#tasklist::-webkit-scrollbar {
+  display: none;
+}
+body{
+  background-color: #1c1c1c;
+  color: #ffff;
+}
